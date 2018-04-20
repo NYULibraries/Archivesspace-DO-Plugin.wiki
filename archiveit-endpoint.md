@@ -1,5 +1,5 @@
-**function**
-----
+* **function**
+
   Returns json data about a digital objects belonging to an archivesspace resource.
 
 * **URL**
