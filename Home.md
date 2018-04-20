@@ -19,6 +19,11 @@ Add a proxy for your backend url in config/config.rb: AppConfig[:backend_proxy_u
 **Summary**
 ***
 
+The Archivesspace DO plugin adds three GET endpoints to the 
 
+GET /plugins/composers/archiveit
 
+GET /plugins/composers/summary
+
+GET /plugins/composers/detailed
 
