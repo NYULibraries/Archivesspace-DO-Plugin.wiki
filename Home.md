@@ -1,4 +1,4 @@
-NYU Archivesspace DO Plugin
+# NYU Archivesspace DO Plugin
 ***
 
 
@@ -19,5 +19,7 @@ Add a proxy for your backend url in config/config.rb: AppConfig[:backend_proxy_u
 
 **Summary**
 ***
+
+
 
 
