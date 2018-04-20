@@ -17,5 +17,7 @@ Enable the plugin by editing the file in config/config.rb: AppConfig[:plugins] =
 
 Add a proxy for your backend url in config/config.rb: AppConfig[:backend_proxy_url] = "http://example.com:8089"
 
+**Summary**
+***
 
 
