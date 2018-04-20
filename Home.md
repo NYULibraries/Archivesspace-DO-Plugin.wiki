@@ -4,7 +4,7 @@
 
 This is an ArchivesSpace plugin that extends the ArchivesSpace API to allow realtime Digital Object lookups.
 
-This plugin was developed against ArchivesSpace v1.5.1 by Hudson Molonglo for New York University.
+This plugin was developed against ArchivesSpace v1.5.1 by [Hudson Molonglo](https://github.com/hudmol/composers) for New York University.
 Getting Started
 
 **How to Install**
