@@ -31,7 +31,8 @@ The Archive-It metadata form provides a verify function that will check that the
 
 ![](https://raw.githubusercontent.com/dmnyu/composers-docs-images/master/ArchiveItValid.png)
 
-**Confirm integration**
+**5. Confirm integration**
+
 The Archive-It metadata for the seed should be dynamically populated through a 
 
 ![](https://github.com/dmnyu/composers-docs-images/blob/master/ArchiveItDisplay.png)
