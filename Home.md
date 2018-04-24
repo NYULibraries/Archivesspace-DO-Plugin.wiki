@@ -33,4 +33,4 @@ The Archivesspace DO plugin adds three GET endpoints to the
 
 **Demo Application**
 
-It is strongly advised to not have applications make calls directly to the ArchivesSpace API. A demo application that consumes and display information with data from the API is available at: [https://github.com/NYULibraries/Composers-API-Demo](https://github.com/NYULibraries/Composers-API-Demo)
+It is strongly advised to not have external applications make calls directly to the ArchivesSpace API. A demo application that consumes and display information with data from the API is available at: [https://github.com/NYULibraries/Composers-API-Demo](https://github.com/NYULibraries/Composers-API-Demo)
