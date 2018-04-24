@@ -16,8 +16,11 @@ Enable the plugin by editing the file in config/config.rb: AppConfig[:plugins] =
 
 Add a proxy for your backend url in config/config.rb: AppConfig[:backend_proxy_url] = "http://example.com:8089"
 
+**Archive-It.org Integration**
+The plugin contains an endpoint to support integration with Archive-It.org. More information can be found here: https://github.com/NYULibraries/Archivesspace-DO-Plugin/wiki/Archive-It-Integration
+
 **Summary**
-***
+
 
 The Archivesspace DO plugin adds three GET endpoints to the 
 
