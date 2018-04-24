@@ -32,6 +32,5 @@ GET /plugins/composers/summary
 GET /plugins/composers/detailed
 
 **Demo Application**
-***
 
 A demo application that consumes the data from the API is available at: [https://github.com/NYULibraries/Composers-API-Demo](https://github.com/NYULibraries/Composers-API-Demo)
