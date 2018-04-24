@@ -4,9 +4,9 @@ The Archivesspace-DO-Plugin includes an endpoint designed for integration with A
 
 following the instructions at: https://github.com/NYULibraries/Archivesspace-DO-Plugin/blob/master/README.md
 
-**2.Get the archive-it URL for a collection**  
+**2. Get an archive-it URL for a collection**  
 
-The /composers/plugins/archiveit endpoint works by passing the 'resource_id' parameter to the endpoint. The parameter needs to be constructed by delimiting the resource identifiers of a resource with '.'. For example, a URL for a collection with resource identifiers 'MSS' '460', would be constructed as:
+The /composers/plugins/archiveit endpoint works by passing the 'resource_id' parameter to the endpoint. The parameter needs to be constructed by delimiting the resource identifiers of a resource with '.'. For example, a URL for a resource in ArchivesSpace with resource identifiers 'MSS' '460', would be constructed as:
 
 > http://demo.nyu.edu:8089/plugins/composers/archiveit?resource_id=mss.460  
 
@@ -27,9 +27,11 @@ In the Archive-It metadata set for a seed, record the the archiveit endpoint URL
 
 **4. Verify the URL in Archive-It**
 
-The Archive-It metadata form provides a verify
+The Archive-It metadata form provides a verify function that will check that the url is accessible and responding with a valid json response. 
 
 ![](https://raw.githubusercontent.com/dmnyu/composers-docs-images/master/ArchiveItValid.png)
-![](https://raw.githubusercontent.com/dmnyu/composers-docs-images/master/ArchiveItRAM2.png)
+
+**Confirm integration**
+The Archive-It metadata for the seed should be dynamically populated through a 
 
 ![](https://github.com/dmnyu/composers-docs-images/blob/master/ArchiveItDisplay.png)
