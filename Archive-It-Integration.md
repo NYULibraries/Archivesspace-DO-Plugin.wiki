@@ -1,13 +1,24 @@
-The Archivesspace-DO-Plugin includes an endpoint designed for integration with Archive-It. The endpoint generates a json response that provides the title, number of digital objects, and a link to provide a user with more information about a collection for a resource in Archivesspace. 
+The Archivesspace-DO-Plugin includes an endpoint designed for integration with Archive-It. The endpoint generates a json response that provides the title, number of digital objects, and a link to provide a user with more information about a collection for a resource in Archivesspace. The URL can be used to create a link between a resource in Archivesspace and a see URL that has been archived in Archive-It.
 
-**1.** Install the plugin, following the instructions at: https://github.com/NYULibraries/Archivesspace-DO-Plugin/blob/master/README.md
+**1. Install the plugin**
+
+following the instructions at: https://github.com/NYULibraries/Archivesspace-DO-Plugin/blob/master/README.md
 
 **2.** Get the URL for a collection 
 
-The /composers/plugins/archiveit endpoint works by passing the 'resource_id' parameter to the enpoint. The parameter needs to be constructed by delimiting the resource identifiers 
+The /composers/plugins/archiveit endpoint works by passing the 'resource_id' parameter to the enpoint. The parameter needs to be constructed by delimiting the resource identifiers of a resource with '.'. For example, a URL for a collection with resource identifiers 'MSS' '460', would be constructed as:
 
-http://demo.nyu.edu:8089/plugins/composers/archiveit?resource_id=mss.460  
+> http://demo.nyu.edu:8089/plugins/composers/archiveit?resource_id=mss.460  
 
-![](https://raw.githubusercontent.com/dmnyu/composers-docs-images/master/ArchiveItRam.png)
+**3. Record the link in Archive-It** 
+
+In the Archive-It metadata 
+
+> ![](https://raw.githubusercontent.com/dmnyu/composers-docs-images/master/ArchiveItRam.png)
+
+**4. Validate the URL in Archive-It**
+
 ![](https://raw.githubusercontent.com/dmnyu/composers-docs-images/master/ArchiveItValid.png)
 ![](https://raw.githubusercontent.com/dmnyu/composers-docs-images/master/ArchiveItRAM2.png)
+
+![](https://github.com/dmnyu/composers-docs-images/blob/master/ArchiveItDisplay.png)
