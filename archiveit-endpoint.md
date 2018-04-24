@@ -1,6 +1,6 @@
 * **function**
 
-  Returns json data about a digital objects belonging to an archivesspace resource.
+  Returns json data with basic information about a resource for integration with the Archive-It service.
 
 * **URL**
 
@@ -34,3 +34,7 @@
 
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `{ }`
+
+**Example Response**
+
+{<br />"title":"Adele Fournet Papers on the Bit Rosie Web Series",<br />"extent":"33 Digital Objects",<br />"display_url":"http://composers.dlts.org:8089/plugins/composers/summary?resource_id=MSS.460&format=html"}
