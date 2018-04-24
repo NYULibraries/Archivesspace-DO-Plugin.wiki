@@ -25,11 +25,11 @@ The plugin contains an endpoint to support integration with Archive-It.org. More
 
 The Archivesspace DO plugin adds three GET endpoints to the 
 
-GET /plugins/composers/archiveit
+[GET /plugins/composers/archiveit](https://github.com/NYULibraries/Archivesspace-DO-Plugin/wiki/archiveit-endpoint)
 
-GET /plugins/composers/summary
+[GET /plugins/composers/summary](https://github.com/NYULibraries/Archivesspace-DO-Plugin/wiki/summary-endpoint)
 
-GET /plugins/composers/detailed
+[GET /plugins/composers/detailed](https://github.com/NYULibraries/Archivesspace-DO-Plugin/wiki/detailed-endpoint)
 
 **Demo Application**
 
