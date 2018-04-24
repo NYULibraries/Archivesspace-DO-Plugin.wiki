@@ -33,6 +33,6 @@ The Archive-It metadata form provides a verify function that will check that the
 
 **5. Confirm integration**
 
-The Archive-It metadata for the seed should be dynamically populated through a 
+The Archive-It metadata for the seed should be dynamically populated through a call to the plugin's archiveit endpoint.
 
 ![](https://github.com/dmnyu/composers-docs-images/blob/master/ArchiveItDisplay.png)
