@@ -4,19 +4,30 @@ The Archivesspace-DO-Plugin includes an endpoint designed for integration with A
 
 following the instructions at: https://github.com/NYULibraries/Archivesspace-DO-Plugin/blob/master/README.md
 
-**2.** Get the URL for a collection 
+**2.Get the archive-it URL for a collection**  
 
-The /composers/plugins/archiveit endpoint works by passing the 'resource_id' parameter to the enpoint. The parameter needs to be constructed by delimiting the resource identifiers of a resource with '.'. For example, a URL for a collection with resource identifiers 'MSS' '460', would be constructed as:
+The /composers/plugins/archiveit endpoint works by passing the 'resource_id' parameter to the endpoint. The parameter needs to be constructed by delimiting the resource identifiers of a resource with '.'. For example, a URL for a collection with resource identifiers 'MSS' '460', would be constructed as:
 
 > http://demo.nyu.edu:8089/plugins/composers/archiveit?resource_id=mss.460  
 
+This endpoint will provide a json response that consists of a title, extent and display_url that Archive-It will format and display in the a seed's page in the service. 
+
+> {
+> "title":"Adele Fournet Papers on the Bit Rosie Web Series",
+> "extent":"33 Digital Objects",
+> "display_url":"http://demo.nyu.edu:8089/plugins/composers/summary?resource_id=mss.460&format=html"
+> }
+
+
 **3. Record the link in Archive-It** 
 
-In the Archive-It metadata 
+In the Archive-It metadata set for a seed, record the the archiveit endpoint URL for the resource that the seed is collected as part of. 
 
-> ![](https://raw.githubusercontent.com/dmnyu/composers-docs-images/master/ArchiveItRam.png)
+![](https://raw.githubusercontent.com/dmnyu/composers-docs-images/master/ArchiveItRam.png)
 
-**4. Validate the URL in Archive-It**
+**4. Verify the URL in Archive-It**
+
+The Archive-It metadata form provides a verify
 
 ![](https://raw.githubusercontent.com/dmnyu/composers-docs-images/master/ArchiveItValid.png)
 ![](https://raw.githubusercontent.com/dmnyu/composers-docs-images/master/ArchiveItRAM2.png)
