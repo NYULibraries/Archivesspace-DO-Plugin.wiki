@@ -16,24 +16,22 @@
    `repo_id=[String]`
    `resource_id=[String]`
 
-* **Data Params**
-
-  None
-
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `{ }`
+    **Content:** `{ $RESPONSE }`
  
 * **Error Response:**
 
-  * **Code:** 400 NOT FOUND <br />
-    **Content:** `{}`
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `<h1>Not Found</h1>`
 
   OR
 
-  * **Code:** 403 UNAUTHORIZED <br />
-    **Content:** `{ }`
+  * **Code:** 403 FORBIDDEN <br />
+    **Content:** `{ <br />
+    "error": "Access denied" <br />
+}`
 
 **Example Response**
 
