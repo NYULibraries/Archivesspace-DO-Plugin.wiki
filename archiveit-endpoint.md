@@ -19,19 +19,23 @@
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `{ $RESPONSE }`
+    **Content:** `{ }`
  
 * **Error Response:**
 
   * **Code:** 404 NOT FOUND <br />
-    **Content:** `<h1>Not Found</h1>`
+    **Content:** `{}`
 
   OR
 
-  * **Code:** 403 FORBIDDEN <br />
-    **Content:** `{ <br />
-    "error": "Access denied" <br />
-}`
+  * **Code:** 403 UNAUTHORIZED <br />
+    **Content:** `{ }`
+
+  OR
+
+  * **Code:** 412 SESSION GONE <br />
+    **Content:** `{ }
+
 
 **Example Response**
 
