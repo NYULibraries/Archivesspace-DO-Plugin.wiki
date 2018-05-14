@@ -4,7 +4,7 @@
 
 * **URL**
 
-  /plugins/composers/summary
+  /plugins/nyudo/repositories/repo_id/summary/:resource_id
 
 * **Method:**
 
@@ -14,7 +14,7 @@
 
    **Required:**
  
-   `resource_id=[String]`
+   `repo_id=[String]`,`resource_id=[String]`
 
 * **Data Params**
 
@@ -23,17 +23,26 @@
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `{ }`
+    **Content:** `{ $RESPONSE }`
  
 * **Error Response:**
 
   * **Code:** 404 NOT FOUND <br />
-    **Content:** `{}`
+    **Content:** `<h1>Not Found</h1>`
 
   OR
 
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ }`
+  * **Code:** 403 FORBIDDEN <br />
+    **Content:** `{ <br />
+    "error": "Access denied" <br />
+}`
+
+  OR
+
+  * **Code:** 412 PRECONDITION FAILED <br />
+    {<br/>
+    "code": "SESSION_GONE",<br/>
+    "error": "No session found for $SESSION_KEY"<br/>}<br/>
 
 ** example response ** 
 
