@@ -23,7 +23,7 @@ This endpoint will provide a json response that consists of a title, extent and 
 
 In the Archive-It metadata set for a seed, record the the archiveit endpoint URL for the resource that the seed is collected as part of. 
 
-![](https://raw.githubusercontent.com/dmnyu/composers-docs-images/master/ArchiveItRam.png)
+![](https://raw.githubusercontent.com/dmnyu/composers-docs-images/master/ArchiveItRAM3.png)
 
 **4. Verify the URL in Archive-It**
 
