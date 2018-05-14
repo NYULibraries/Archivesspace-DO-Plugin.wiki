@@ -6,16 +6,16 @@ following the instructions at: https://github.com/NYULibraries/Archivesspace-DO-
 
 **2. Get an archive-it URL for a collection**  
 
-The /composers/plugins/archiveit endpoint works by passing the 'resource_id' parameter to the endpoint. The parameter needs to be constructed by delimiting the resource identifiers of a resource with '.'. For example, a URL for a resource in ArchivesSpace with resource identifiers 'MSS' '460', would be constructed as:
+The archiveit endpoint works by passing the a repository id and resource_id parameter as part of the url of the endpoint. The parameter needs to be constructed by delimiting the resource identifiers of a resource with '.'. For example, a URL for a resource in ArchivesSpace in repository 2 with resource identifiers 'MSS' '460', to get the archivit response would be constructed as:
 
-> http://demo.nyu.edu:8089/plugins/composers/archiveit?resource_id=mss.460  
+> http://demo.nyu.edu:8089/plugins/nyudo/repositories/2/archiveit/mss.460
 
 This endpoint will provide a json response that consists of a title, extent and display_url that Archive-It will format and display in the a seed's page in the service. 
 
 > {
 > "title":"Adele Fournet Papers on the Bit Rosie Web Series",
 > "extent":"33 Digital Objects",
-> "display_url":"http://demo.nyu.edu:8089/plugins/composers/summary?resource_id=mss.460&format=html"
+> "display_url":"http://demo.nyu.edu:8089/plugins/nyudo/repositories/2/summary/mss.460&format"
 > }
 
 
