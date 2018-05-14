@@ -6,7 +6,7 @@
 
 * **URL**
 
-  /plugins/composers/detailed
+  /plugins/nyudo/repositories/:repo_id/detailed/:component_id
 
 * **Method:**
 
@@ -16,7 +16,7 @@
 
    **Required:**
  
-   `component_id=[String]`
+   `repo_id=[String]`,`component_id=[String]`
 
 * **Data Params**
 
@@ -34,8 +34,13 @@
 
   OR
 
-  * **Code:** 401 UNAUTHORIZED <br />
+  * **Code:** 403 UNAUTHORIZED <br />
     **Content:** `{ }`
+
+  OR
+
+  * **Code:** 412 SESSION GONE <br />
+    **Content:** `{ }
 
 
 **example response**
