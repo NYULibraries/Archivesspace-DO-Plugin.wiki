@@ -4,7 +4,7 @@
 
 * **URL**
 
-  /plugins/composers/archiveit
+  /plugins/composers/repositories/:repo_id/archiveit/:resource_id
 
 * **Method:**
 
@@ -13,7 +13,7 @@
 *  **URL Params**
 
    **Required:**
- 
+   `repo_id=[String]`
    `resource_id=[String]`
 
 * **Data Params**
@@ -27,12 +27,12 @@
  
 * **Error Response:**
 
-  * **Code:** 404 NOT FOUND <br />
+  * **Code:** 400 NOT FOUND <br />
     **Content:** `{}`
 
   OR
 
-  * **Code:** 401 UNAUTHORIZED <br />
+  * **Code:** 403 UNAUTHORIZED <br />
     **Content:** `{ }`
 
 **Example Response**
